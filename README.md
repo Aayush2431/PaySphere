@@ -67,4 +67,4 @@ rohan@paysphere.dev / Demo@123
 
 
 ## Live Website Link
-[Link](https://pay-sphere-ochre.vercel.app)
+[PaySphere](https://pay-sphere-ochre.vercel.app)
